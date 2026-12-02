@@ -1,0 +1,403 @@
+design,ad_minus_psa,power
+Observed sample sizes,0,0.05
+Observed sample sizes,5e-05,0.0500786959859326
+Observed sample sizes,0.0001,0.0508898812968797
+Observed sample sizes,0.00015,0.0524284670406096
+Observed sample sizes,0.0002,0.0546914225932165
+Observed sample sizes,0.00025,0.0576776869858081
+Observed sample sizes,0.0003,0.061388018787083
+Observed sample sizes,0.00035,0.065824788699382
+Observed sample sizes,0.0004,0.0709917199141074
+Observed sample sizes,0.00045,0.0768935820050669
+Observed sample sizes,0.0005,0.0835358447729329
+Observed sample sizes,0.00055,0.0909242989886914
+Observed sample sizes,0.0006,0.0990646514169634
+Observed sample sizes,0.00065,0.10796210182966
+Observed sample sizes,0.0007,0.117620909944688
+Observed sample sizes,0.00075,0.128043960341297
+Observed sample sizes,0.0008,0.139232333411164
+Observed sample sizes,0.00085,0.151184890300495
+Observed sample sizes,0.0009,0.163897879581899
+Observed sample sizes,0.00095,0.177364573064954
+Observed sample sizes,0.001,0.191574937711575
+Observed sample sizes,0.00105,0.206515350068715
+Observed sample sizes,0.0011,0.222168358970155
+Observed sample sizes,0.00115,0.238512501497283
+Observed sample sizes,0.0012,0.255522176333989
+Observed sample sizes,0.00125,0.273167577713853
+Observed sample sizes,0.0013,0.291414692151968
+Observed sample sizes,0.00135,0.310225359094484
+Observed sample sizes,0.0014,0.329557395524282
+Observed sample sizes,0.00145,0.349364783450608
+Observed sample sizes,0.0015,0.369597918105283
+Observed sample sizes,0.00155,0.390203913590272
+Observed sample sizes,0.0016,0.411126961693436
+Observed sample sizes,0.00165,0.43230873863335
+Observed sample sizes,0.0017,0.453688853631409
+Observed sample sizes,0.00175,0.475205332459635
+Observed sample sizes,0.0018,0.496795128493144
+Observed sample sizes,0.00185,0.518394653321571
+Observed sample sizes,0.0019,0.539940318655331
+Observed sample sizes,0.00195,0.561369081107763
+Observed sample sizes,0.002,0.582618981446734
+Observed sample sizes,0.00205,0.60362967008832
+Observed sample sizes,0.0021,0.624342910946179
+Observed sample sizes,0.00215,0.644703056244066
+Observed sample sizes,0.0022,0.664657485533157
+Observed sample sizes,0.00225,0.684157002914124
+Observed sample sizes,0.0023,0.703156187327255
+Observed sample sizes,0.00235,0.721613691720782
+Observed sample sizes,0.0024,0.739492487914747
+Observed sample sizes,0.00245,0.756760055020937
+Observed sample sizes,0.0025,0.773388510333978
+Observed sample sizes,0.00255,0.789354682650379
+Observed sample sizes,0.0026,0.804640128977953
+Observed sample sizes,0.00265,0.819231096546075
+Observed sample sizes,0.0027,0.833118432898377
+Observed sample sizes,0.00275,0.846297447627215
+Observed sample sizes,0.0028,0.858767729979933
+Observed sample sizes,0.00285,0.870532927120544
+Observed sample sizes,0.0029,0.881600488260105
+Observed sample sizes,0.00295,0.891981380171653
+Observed sample sizes,0.003,0.901689779781065
+Observed sample sizes,0.00305,0.910742749577256
+Observed sample sizes,0.0031,0.919159901519696
+Observed sample sizes,0.00315,0.92696305494753
+Observed sample sizes,0.0032,0.934175893723422
+Observed sample sizes,0.00325,0.940823627489531
+Observed sample sizes,0.0033,0.946932661486816
+Observed sample sizes,0.00335,0.952530278906765
+Observed sample sizes,0.0034,0.957644339222015
+Observed sample sizes,0.00345,0.96230299539381
+Observed sample sizes,0.0035,0.966534432294486
+Observed sample sizes,0.00355,0.970366628125426
+Observed sample sizes,0.0036,0.973827140067607
+Observed sample sizes,0.00365,0.976942914883716
+Observed sample sizes,0.0037,0.979740124707059
+Observed sample sizes,0.00375,0.982244027810597
+Observed sample sizes,0.0038,0.984478853755176
+Observed sample sizes,0.00385,0.986467711973293
+Observed sample sizes,0.0039,0.988232522555841
+Observed sample sizes,0.00395,0.989793967774978
+Observed sample sizes,0.004,0.991171462695737
+Observed sample sizes,0.00405,0.992383143100357
+Observed sample sizes,0.0041,0.993445868869501
+Observed sample sizes,0.00415,0.994375240929595
+Observed sample sizes,0.0042,0.995185629881036
+Observed sample sizes,0.00425,0.995890214462861
+Observed sample sizes,0.0043,0.996501028080458
+Observed sample sizes,0.00435,0.997029011718708
+Observed sample sizes,0.0044,0.997484071678232
+Observed sample sizes,0.00445,0.997875140702211
+Observed sample sizes,0.0045,0.998210241200711
+Observed sample sizes,0.00455,0.998496549424327
+Observed sample sizes,0.0046,0.998740459585311
+Observed sample sizes,0.00465,0.998947647068819
+Observed sample sizes,0.0047,0.999123130016678
+Observed sample sizes,0.00475,0.999271328698803
+Observed sample sizes,0.0048,0.999396122211208
+Observed sample sizes,0.00485,0.999500902153303
+Observed sample sizes,0.0049,0.999588623039736
+Observed sample sizes,0.00495,0.999661849293189
+Observed sample sizes,0.005,0.999722798743978
+Observed sample sizes,0.00505,0.999773382630253
+Observed sample sizes,0.0051,0.999815242149569
+Observed sample sizes,0.00515,0.999849781659049
+Observed sample sizes,0.0052,0.999878198658193
+Observed sample sizes,0.00525,0.999901510716428
+Observed sample sizes,0.0053,0.999920579527581
+Observed sample sizes,0.00535,0.99993613228674
+Observed sample sizes,0.0054,0.999948780592171
+Observed sample sizes,0.00545,0.99995903707716
+Observed sample sizes,0.0055,0.999967329974678
+Observed sample sizes,0.00555,0.999974015812427
+Observed sample sizes,0.0056,0.999979390427821
+Observed sample sizes,0.00565,0.999983698482579
+Observed sample sizes,0.0057,0.999987141645262
+Observed sample sizes,0.00575,0.999989885597937
+Observed sample sizes,0.0058,0.99999206601051
+Observed sample sizes,0.00585,0.999993793613583
+Observed sample sizes,0.0059,0.999995158488112
+Observed sample sizes,0.00595,0.999996233678082
+Observed sample sizes,0.006,0.99999707822083
+Observed sample sizes,0.00605,0.999997739678824
+Observed sample sizes,0.0061,0.999998256246642
+Observed sample sizes,0.00615,0.999998658497623
+Observed sample sizes,0.0062,0.999998970826265
+Observed sample sizes,0.00625,0.999999212634835
+Observed sample sizes,0.0063,0.999999399305893
+Observed sample sizes,0.00635,0.999999542996362
+Observed sample sizes,0.0064,0.999999653283496
+Observed sample sizes,0.00645,0.999999737688442
+Observed sample sizes,0.0065,0.999999802099044
+Observed sample sizes,0.00655,0.999999851110034
+Observed sample sizes,0.0066,0.99999988829578
+Observed sample sizes,0.00665,0.999999916428173
+Observed sample sizes,0.0067,0.999999937650072
+Observed sample sizes,0.00675,0.999999953612887
+Observed sample sizes,0.0068,0.999999965585325
+Observed sample sizes,0.00685,0.999999974539053
+Observed sample sizes,0.0069,0.999999981215932
+Observed sample sizes,0.00695,0.999999986180619
+Observed sample sizes,0.007,0.999999989861562
+Observed sample sizes,0.00705,0.999999992582856
+Observed sample sizes,0.0071,0.999999994588904
+Observed sample sizes,0.00715,0.999999996063444
+Observed sample sizes,0.0072,0.999999997144186
+Observed sample sizes,0.00725,0.999999997934023
+Observed sample sizes,0.0073,0.9999999985096
+Observed sample sizes,0.00735,0.999999998927835
+Observed sample sizes,0.0074,0.999999999230866
+Observed sample sizes,0.00745,0.999999999449797
+Observed sample sizes,0.0075,0.999999999607513
+Observed sample sizes,0.00755,0.999999999720805
+Observed sample sizes,0.0076,0.999999999801951
+Observed sample sizes,0.00765,0.999999999859907
+Observed sample sizes,0.0077,0.999999999901181
+Observed sample sizes,0.00775,0.999999999930491
+Observed sample sizes,0.0078,0.999999999951244
+Observed sample sizes,0.00785,0.999999999965897
+Observed sample sizes,0.0079,0.999999999976213
+Observed sample sizes,0.00795,0.999999999983455
+Observed sample sizes,0.008,0.999999999988525
+Observed sample sizes,0.00805,0.999999999992063
+Observed sample sizes,0.0081,0.999999999994526
+Observed sample sizes,0.00815,0.999999999996235
+Observed sample sizes,0.0082,0.999999999997418
+Observed sample sizes,0.00825,0.999999999998234
+Observed sample sizes,0.0083,0.999999999998796
+Observed sample sizes,0.00835,0.999999999999181
+Observed sample sizes,0.0084,0.999999999999445
+Observed sample sizes,0.00845,0.999999999999624
+Observed sample sizes,0.0085,0.999999999999747
+Observed sample sizes,0.00855,0.99999999999983
+Observed sample sizes,0.0086,0.999999999999886
+Observed sample sizes,0.00865,0.999999999999924
+Observed sample sizes,0.0087,0.999999999999949
+Observed sample sizes,0.00875,0.999999999999966
+Observed sample sizes,0.0088,0.999999999999978
+Observed sample sizes,0.00885,0.999999999999985
+Observed sample sizes,0.0089,0.99999999999999
+Observed sample sizes,0.00895,0.999999999999994
+Observed sample sizes,0.009,0.999999999999996
+Observed sample sizes,0.00905,0.999999999999997
+Observed sample sizes,0.0091,0.999999999999998
+Observed sample sizes,0.00915,0.999999999999999
+Observed sample sizes,0.0092,0.999999999999999
+Observed sample sizes,0.00925,1
+Observed sample sizes,0.0093,1
+Observed sample sizes,0.00935,1
+Observed sample sizes,0.0094,1
+Observed sample sizes,0.00945,1
+Observed sample sizes,0.0095,1
+Observed sample sizes,0.00955,1
+Observed sample sizes,0.0096,1
+Observed sample sizes,0.00965,1
+Observed sample sizes,0.0097,1
+Observed sample sizes,0.00975,1
+Observed sample sizes,0.0098,1
+Observed sample sizes,0.00985,1
+Observed sample sizes,0.0099,1
+Observed sample sizes,0.00995,1
+Observed sample sizes,0.01,1
+"Near-equal split, same total",0,0.05
+"Near-equal split, same total",5e-05,0.0524013128403294
+"Near-equal split, same total",0.0001,0.0596326867209429
+"Near-equal split, same total",0.00015,0.0717868551947059
+"Near-equal split, same total",0.0002,0.0890022955420565
+"Near-equal split, same total",0.00025,0.111423988231336
+"Near-equal split, same total",0.0003,0.13915583982072
+"Near-equal split, same total",0.00035,0.17221055540682
+"Near-equal split, same total",0.0004,0.210463240286002
+"Near-equal split, same total",0.00045,0.253614827663407
+"Near-equal split, same total",0.0005,0.301170517852664
+"Near-equal split, same total",0.00055,0.352436814397675
+"Near-equal split, same total",0.0006,0.40653860525638
+"Near-equal split, same total",0.00065,0.462455320476474
+"Near-equal split, same total",0.0007,0.519072833429772
+"Near-equal split, same total",0.00075,0.575245810709784
+"Near-equal split, same total",0.0008,0.629863958084778
+"Near-equal split, same total",0.00085,0.68191524888117
+"Near-equal split, same total",0.0009,0.730539799560789
+"Near-equal split, same total",0.00095,0.775069459012916
+"Near-equal split, same total",0.001,0.815050153057732
+"Near-equal split, same total",0.00105,0.850246241581661
+"Near-equal split, same total",0.0011,0.880628254613345
+"Near-equal split, same total",0.00115,0.906347076837009
+"Near-equal split, same total",0.0012,0.927698747539207
+"Near-equal split, same total",0.00125,0.945084457927433
+"Near-equal split, same total",0.0013,0.958970103568748
+"Near-equal split, same total",0.00135,0.969849024270874
+"Near-equal split, same total",0.0014,0.97821052956082
+"Near-equal split, same total",0.00145,0.984515668838555
+"Near-equal split, same total",0.0015,0.989180639362111
+"Near-equal split, same total",0.00155,0.992567360136773
+"Near-equal split, same total",0.0016,0.994980142968486
+"Near-equal split, same total",0.00165,0.996667074051412
+"Near-equal split, same total",0.0017,0.997824647209026
+"Near-equal split, same total",0.00175,0.998604303377219
+"Near-equal split, same total",0.0018,0.999119760740782
+"Near-equal split, same total",0.00185,0.999454301130108
+"Near-equal split, same total",0.0019,0.99966745911396
+"Near-equal split, same total",0.00195,0.999800805967831
+"Near-equal split, same total",0.002,0.99988271330162
+"Near-equal split, same total",0.00205,0.999932116174839
+"Near-equal split, same total",0.0021,0.999961378000776
+"Near-equal split, same total",0.00215,0.999978399611902
+"Near-equal split, same total",0.0022,0.999988124396767
+"Near-equal split, same total",0.00225,0.999993581590168
+"Near-equal split, same total",0.0023,0.999996589732924
+"Near-equal split, same total",0.00235,0.999998218642157
+"Near-equal split, same total",0.0024,0.999999085193114
+"Near-equal split, same total",0.00245,0.999999538110909
+"Near-equal split, same total",0.0025,0.999999770706695
+"Near-equal split, same total",0.00255,0.9999998880803
+"Near-equal split, same total",0.0026,0.999999946284458
+"Near-equal split, same total",0.00265,0.999999974649355
+"Near-equal split, same total",0.0027,0.999999988235008
+"Near-equal split, same total",0.00275,0.999999994630595
+"Near-equal split, same total",0.0028,0.99999999759003
+"Near-equal split, same total",0.00285,0.999999998936183
+"Near-equal split, same total",0.0029,0.999999999538138
+"Near-equal split, same total",0.00295,0.999999999802773
+"Near-equal split, same total",0.003,0.999999999917158
+"Near-equal split, same total",0.00305,0.999999999965772
+"Near-equal split, same total",0.0031,0.999999999986088
+"Near-equal split, same total",0.00315,0.999999999994437
+"Near-equal split, same total",0.0032,0.999999999997812
+"Near-equal split, same total",0.00325,0.999999999999153
+"Near-equal split, same total",0.0033,0.999999999999677
+"Near-equal split, same total",0.00335,0.999999999999879
+"Near-equal split, same total",0.0034,0.999999999999955
+"Near-equal split, same total",0.00345,0.999999999999984
+"Near-equal split, same total",0.0035,0.999999999999994
+"Near-equal split, same total",0.00355,0.999999999999998
+"Near-equal split, same total",0.0036,0.999999999999999
+"Near-equal split, same total",0.00365,1
+"Near-equal split, same total",0.0037,1
+"Near-equal split, same total",0.00375,1
+"Near-equal split, same total",0.0038,1
+"Near-equal split, same total",0.00385,1
+"Near-equal split, same total",0.0039,1
+"Near-equal split, same total",0.00395,1
+"Near-equal split, same total",0.004,1
+"Near-equal split, same total",0.00405,1
+"Near-equal split, same total",0.0041,1
+"Near-equal split, same total",0.00415,1
+"Near-equal split, same total",0.0042,1
+"Near-equal split, same total",0.00425,1
+"Near-equal split, same total",0.0043,1
+"Near-equal split, same total",0.00435,1
+"Near-equal split, same total",0.0044,1
+"Near-equal split, same total",0.00445,1
+"Near-equal split, same total",0.0045,1
+"Near-equal split, same total",0.00455,1
+"Near-equal split, same total",0.0046,1
+"Near-equal split, same total",0.00465,1
+"Near-equal split, same total",0.0047,1
+"Near-equal split, same total",0.00475,1
+"Near-equal split, same total",0.0048,1
+"Near-equal split, same total",0.00485,1
+"Near-equal split, same total",0.0049,1
+"Near-equal split, same total",0.00495,1
+"Near-equal split, same total",0.005,1
+"Near-equal split, same total",0.00505,1
+"Near-equal split, same total",0.0051,1
+"Near-equal split, same total",0.00515,1
+"Near-equal split, same total",0.0052,1
+"Near-equal split, same total",0.00525,1
+"Near-equal split, same total",0.0053,1
+"Near-equal split, same total",0.00535,1
+"Near-equal split, same total",0.0054,1
+"Near-equal split, same total",0.00545,1
+"Near-equal split, same total",0.0055,1
+"Near-equal split, same total",0.00555,1
+"Near-equal split, same total",0.0056,1
+"Near-equal split, same total",0.00565,1
+"Near-equal split, same total",0.0057,1
+"Near-equal split, same total",0.00575,1
+"Near-equal split, same total",0.0058,1
+"Near-equal split, same total",0.00585,1
+"Near-equal split, same total",0.0059,1
+"Near-equal split, same total",0.00595,1
+"Near-equal split, same total",0.006,1
+"Near-equal split, same total",0.00605,1
+"Near-equal split, same total",0.0061,1
+"Near-equal split, same total",0.00615,1
+"Near-equal split, same total",0.0062,1
+"Near-equal split, same total",0.00625,1
+"Near-equal split, same total",0.0063,1
+"Near-equal split, same total",0.00635,1
+"Near-equal split, same total",0.0064,1
+"Near-equal split, same total",0.00645,1
+"Near-equal split, same total",0.0065,1
+"Near-equal split, same total",0.00655,1
+"Near-equal split, same total",0.0066,1
+"Near-equal split, same total",0.00665,1
+"Near-equal split, same total",0.0067,1
+"Near-equal split, same total",0.00675,1
+"Near-equal split, same total",0.0068,1
+"Near-equal split, same total",0.00685,1
+"Near-equal split, same total",0.0069,1
+"Near-equal split, same total",0.00695,1
+"Near-equal split, same total",0.007,1
+"Near-equal split, same total",0.00705,1
+"Near-equal split, same total",0.0071,1
+"Near-equal split, same total",0.00715,1
+"Near-equal split, same total",0.0072,1
+"Near-equal split, same total",0.00725,1
+"Near-equal split, same total",0.0073,1
+"Near-equal split, same total",0.00735,1
+"Near-equal split, same total",0.0074,1
+"Near-equal split, same total",0.00745,1
+"Near-equal split, same total",0.0075,1
+"Near-equal split, same total",0.00755,1
+"Near-equal split, same total",0.0076,1
+"Near-equal split, same total",0.00765,1
+"Near-equal split, same total",0.0077,1
+"Near-equal split, same total",0.00775,1
+"Near-equal split, same total",0.0078,1
+"Near-equal split, same total",0.00785,1
+"Near-equal split, same total",0.0079,1
+"Near-equal split, same total",0.00795,1
+"Near-equal split, same total",0.008,1
+"Near-equal split, same total",0.00805,1
+"Near-equal split, same total",0.0081,1
+"Near-equal split, same total",0.00815,1
+"Near-equal split, same total",0.0082,1
+"Near-equal split, same total",0.00825,1
+"Near-equal split, same total",0.0083,1
+"Near-equal split, same total",0.00835,1
+"Near-equal split, same total",0.0084,1
+"Near-equal split, same total",0.00845,1
+"Near-equal split, same total",0.0085,1
+"Near-equal split, same total",0.00855,1
+"Near-equal split, same total",0.0086,1
+"Near-equal split, same total",0.00865,1
+"Near-equal split, same total",0.0087,1
+"Near-equal split, same total",0.00875,1
+"Near-equal split, same total",0.0088,1
+"Near-equal split, same total",0.00885,1
+"Near-equal split, same total",0.0089,1
+"Near-equal split, same total",0.00895,1
+"Near-equal split, same total",0.009,1
+"Near-equal split, same total",0.00905,1
+"Near-equal split, same total",0.0091,1
+"Near-equal split, same total",0.00915,1
+"Near-equal split, same total",0.0092,1
+"Near-equal split, same total",0.00925,1
+"Near-equal split, same total",0.0093,1
+"Near-equal split, same total",0.00935,1
+"Near-equal split, same total",0.0094,1
+"Near-equal split, same total",0.00945,1
+"Near-equal split, same total",0.0095,1
+"Near-equal split, same total",0.00955,1
+"Near-equal split, same total",0.0096,1
+"Near-equal split, same total",0.00965,1
+"Near-equal split, same total",0.0097,1
+"Near-equal split, same total",0.00975,1
+"Near-equal split, same total",0.0098,1
+"Near-equal split, same total",0.00985,1
+"Near-equal split, same total",0.0099,1
+"Near-equal split, same total",0.00995,1
+"Near-equal split, same total",0.01,1

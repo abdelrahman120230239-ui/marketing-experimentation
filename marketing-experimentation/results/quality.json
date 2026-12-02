@@ -1,0 +1,27 @@
+{
+  "source_sha256": "de6ce8def1a6559e9e5ab364fce07cfe2e84f02dd407c3586eea55743c7e17f2",
+  "matches_pinned_kaggle_v1": true,
+  "rows": 588101,
+  "distinct_user_ids": 588101,
+  "duplicate_record_rows_beyond_first": 0,
+  "rows_with_repeated_user_id": 0,
+  "user_ids_in_multiple_groups": 0,
+  "missing_by_source_field": {
+    "Unnamed: 0": 0,
+    "user id": 0,
+    "test group": 0,
+    "converted": 0,
+    "total ads": 0,
+    "most ads day": 0,
+    "most ads hour": 0
+  },
+  "invalid_group_rows": 0,
+  "invalid_conversion_rows": 0,
+  "invalid_weekday_rows": 0,
+  "ignored_columns": [
+    "Unnamed: 0"
+  ],
+  "invalid_total_ads_rows": 0,
+  "invalid_peak_hour_rows": 0,
+  "zero_impression_rows": 0
+}
